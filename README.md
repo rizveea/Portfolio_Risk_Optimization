@@ -1,7 +1,7 @@
 # Portfolio Risk Optimization
 
 ## Business Context
-Risk management is critical in both financial portfolios and supply chain operations. This project applies **Conditional Value-at-Risk (CVaR)** optimization—the same mathematical frameworks used in supply chain risk management—to construct portfolios that minimize downside risk while meeting return targets.
+Risk management is critical in both financial portfolios and supply chain operations. This project applies **Conditional Value-at-Risk (CVaR)** optimization the same mathematical frameworks used in supply chain risk management to construct portfolios that minimize downside risk while meeting return targets.
 
 ## Project Highlights
 
